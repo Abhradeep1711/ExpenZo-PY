@@ -1,135 +1,202 @@
 # ExpenZo-PY
-A simple and beginner-friendly web application for students to manage their income and expenses.
+# 💰 ExpenZo-Py — Student Expense Tracker (Python Edition)
 
-📌 About the Project
-ExpenZo is a web-based expense tracking application developed as a Project-Based Learning (PBL) project.
+> A simple and beginner-friendly desktop application for students to manage their income and expenses, built with Python and Tkinter.
 
-The main purpose of ExpenZo is to help students keep track of their income, expenses, available balance, and spending patterns in one place.
+## 📌 About the Project
 
-The project is being developed using HTML, CSS, and Vanilla JavaScript, with a focus on learning practical web development, JavaScript, data handling, and collaborative GitHub development.
+**ExpenZo-Py** is the Python version of [ExpenZo](https://github.com/rana-tarafdar/ExpenZo), our web-based expense tracker built with HTML, CSS, and Vanilla JavaScript.
 
-🎯 Objectives
-Track personal income and expenses.
-Calculate the available balance.
-Organize expenses into categories.
-Maintain transaction records.
-Provide useful spending information through analytics.
-Learn practical JavaScript development.
-Learn how to work collaboratively using Git and GitHub.
+It is developed as a **Project-Based Learning (PBL)** project. It solves the same problem as the original: helping students keep track of their **income, expenses, available balance, and spending patterns** in one place. This time we build it as a desktop application, using Python.
 
-👨‍🎓 Target Users
-The primary target users of ExpenZo are students who want a simple way to manage their day-to-day finances.
+Building the same idea in two languages helps us compare how the same logic (CRUD, calculations, validation, data storage) is written in JavaScript and in Python.
 
-✨ Planned Features
-💰 Income Management
-Add income manually.
-View income records.
-Edit income records.
-Delete income records.
-Support for recurring monthly income.
-💸 Expense Management
-Add expenses.
-Categorize expenses.
-Add date and description.
-Select payment method.
-Edit expenses.
-Delete expenses.
-🏠 Dashboard
-Total income.
-Total expenses.
-Available balance.
-Recent transactions.
-Quick access to important features.
-📊 Analytics & Reports
-Income vs. expenses.
-Category-wise spending.
-Monthly spending information.
-Spending trends and visual reports.
-💾 Data Management
-Store application data in the browser.
-Use JavaScript objects and JSON data.
-Use LocalStorage for persistent browser-side storage.
-Future support for exporting data as JSON.
-🛠️ Technologies
-HTML5 — Structure
-CSS3 — Styling and responsive interface
-Vanilla JavaScript — Application logic and functionality
-JSON — Data representation
-LocalStorage — Browser-side data persistence
-Git & GitHub — Version control and team collaboration
-📁 Project Structure
-ExpenZo/
+---
+
+## 🎯 Objectives
+
+- Track personal income and expenses.
+- Calculate the available balance.
+- Organize expenses into categories.
+- Maintain transaction records.
+- Provide useful spending information through analytics.
+- Learn practical Python development and GUI programming.
+- Compare the Python implementation with the JavaScript version.
+- Learn how to work collaboratively using Git and GitHub.
+
+---
+
+## 👨‍🎓 Target Users
+
+The primary target users are **students** who want a simple way to manage their day-to-day finances, without needing a browser or internet connection.
+
+---
+
+## ✨ Planned Features
+
+### 🔐 User Access
+- Simple login screen.
+- Basic input checks for credentials.
+
+### 💰 Income Management
+- Add income with source, amount, and date.
+- View income records.
+- Edit income records.
+- Delete income records.
+
+### 💸 Expense Management
+- Add expenses with amount, date, and description.
+- Categorize expenses (Food, Travel, Books, Entertainment, etc.).
+- Select payment method.
+- Edit expenses.
+- Delete expenses.
+
+### 🏠 Dashboard
+- Total income.
+- Total expenses.
+- Available balance.
+- Recent transactions.
+- Quick navigation to all features.
+
+### 📊 Analytics & Reports
+- Income vs. expenses summary.
+- Category-wise spending.
+- Monthly spending information.
+- Simple charts (bar and pie) for spending visualization.
+
+### 💾 Data Management
+- Store data in local JSON files, so records persist between sessions.
+- Export data to JSON or CSV.
+- Future support for importing data from the JavaScript version.
+
+---
+
+## 🛠️ Technologies
+
+- **Python 3** — Application logic
+- **Tkinter** — Graphical user interface (built into Python)
+- **JSON** — Data storage
+- **Matplotlib** *(optional)* — Charts and analytics
+- **Git & GitHub** — Version control and team collaboration
+
+---
+
+## 📁 Project Structure
+
+```
+ExpenZo-Py/
 │
-├── index.html
-├── login.html
-├── dashboard.html
-├── transactions.html
-├── reports.html
+├── main.py                  # Entry point of the application
 │
-├── css/
-│   ├── style.css
-│   ├── login.css
-│   ├── dashboard.css
-│   ├── transactions.css
-│   └── reports.css
+├── ui/
+│   ├── login_window.py
+│   ├── dashboard.py
+│   ├── income_window.py
+│   ├── expense_window.py
+│   └── analytics_window.py
 │
-├── js/
-│   ├── auth.js
-│   ├── dashboard.js
-│   ├── transactions.js
-│   ├── reports.js
-│   ├── storage.js
-│   ├── calculations.js
-│   ├── validation.js
-│   └── utils.js
+├── core/
+│   ├── storage.py           # Read/write JSON data
+│   ├── calculations.py      # Totals, balance, category sums
+│   ├── validation.py        # Input checking
+│   └── utils.py             # Helper functions
 │
 ├── data/
 │   ├── categories.json
-│   └── sample-data.json
-│
-├── assets/
-│   ├── images/
-│   └── icons/
+│   └── transactions.json
 │
 ├── README.md
+├── requirements.txt
 └── .gitignore
-👥 Team
-Member	Role
-Rana Tarafdar	Team Leader
-Rajdeep	Team Member
-Taukir	Team Member
-Akanshu	Team Member
-Abhradeep	Team Member
-GitHub Profiles
-Rana Tarafdar
-Rajdeep
-Taukir
-Akanshu
-Abhradeep
-🌱 Learning Goals
+```
+
+---
+
+## ▶️ How to Run
+
+1. Install Python 3.9 or above.
+2. Clone the repository:
+   ```bash
+   git clone https://github.com/rana-tarafdar/ExpenZo-Py.git
+   cd ExpenZo-Py
+   ```
+3. Install the optional dependencies (only needed for charts):
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Run the application:
+   ```bash
+   python main.py
+   ```
+
+---
+
+## 🔄 ExpenZo (JavaScript) vs ExpenZo-Py (Python)
+
+| Aspect | ExpenZo (JavaScript) | ExpenZo-Py (Python) |
+| ------ | -------------------- | ------------------- |
+| Type | Web application | Desktop application |
+| Interface | HTML + CSS | Tkinter |
+| Logic | Vanilla JavaScript | Python |
+| Data storage | Browser LocalStorage | Local JSON files |
+| Charts | Browser-based visuals | Matplotlib |
+| Runs on | Any web browser | Any system with Python |
+
+---
+
+## 👥 Team
+
+| Member            | Role        |
+| ----------------- | ----------- |
+| **Rana Tarafdar** | Team Leader |
+| **Rajdeep**       | Team Member |
+| **Taukir**        | Team Member |
+| **Akanshu**       | Team Member |
+| **Abhradeep**     | Team Member |
+
+### GitHub Profiles
+
+- [Rana Tarafdar](https://github.com/rana-tarafdar)
+- [Rajdeep](https://github.com/rajdeepbanerjeesp-star)
+- [Taukir](https://github.com/taukir666sabri)
+- [Akanshu](https://github.com/akanshumallick2007-hash)
+- [Abhradeep](https://github.com/Abhradeep1711)
+
+---
+
+## 🌱 Learning Goals
+
 Through this project, the team aims to gain practical experience in:
 
-HTML and CSS
-JavaScript
-DOM manipulation
-JavaScript objects and arrays
-JSON
-LocalStorage
-Form handling
-Input validation
-CRUD operations
-Data calculations
-Git and GitHub
-Team-based software development
-🚧 Project Status
-Currently in development.
+- Python fundamentals
+- Functions, modules, and project structure
+- Lists, dictionaries, and JSON handling
+- File handling
+- GUI programming with Tkinter
+- Input validation and error handling
+- CRUD operations
+- Data calculations and basic data visualization
+- Git and GitHub
+- Team-based software development
 
-The project is being developed step by step, starting with the basic project structure and gradually implementing authentication, transaction management, data storage, dashboard functionality, and analytics.
+---
 
-📚 Project Type
-Project-Based Learning (PBL)
+## 🚧 Project Status
 
-This project is created for educational purposes to develop practical programming, web development, and teamwork skills.
+**Currently in development.**
 
-📄 License
+The project is being built step by step: first the core logic (storage, calculations, validation), then the Tkinter screens, and finally analytics and export features.
+
+---
+
+## 📚 Project Type
+
+**Project-Based Learning (PBL)**
+
+This project is created for educational purposes to develop practical programming and teamwork skills.
+
+---
+
+## 📄 License
+
 This project is developed for educational purposes.
